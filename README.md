@@ -1,18 +1,16 @@
 <div align="center">
 
-  <!-- Animated Typing Header -->
   <img src="https://demolab.com" alt="Typing SVG" />
 
   <p>
     Passionate about uncovering stories hidden in data, building predictive ML models, and solving real-world problems.
   </p>
 
-  <!-- Social & Portfolio Badges -->
   <p>
     <a href="https://github.io">
       <img src="https://shields.io" alt="Portfolio" />
     </a>
-    <a href="https://www.linkedin.com/">
+    <a href="https://linkedin.com">
       <img src="https://shields.io" alt="LinkedIn" />
     </a>
     <a href="https://github.com">
@@ -35,16 +33,16 @@
 ### 🛠️ Tech Stack & Tools
 
 <p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="SQL" />
+  <img src="https://shields.io" alt="Pandas" />
+  <img src="https://shields.io" alt="NumPy" />
+  <img src="https://shields.io" alt="Scikit-Learn" />
+  <img src="https://shields.io" alt="Java" />
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="CSS3" />
+  <img src="https://shields.io" alt="Jupyter" />
+  <img src="https://shields.io" alt="Git" />
 </p>
 
 ---
@@ -63,12 +61,12 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://vercel.app" />
-  <img height="165" src="https://vercel.app" />
+  <img height="165" src="https://vercel.app" alt="GitHub Stats" />
+  <img height="165" src="https://vercel.app" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://demolab.com" />
+  <img src="https://demolab.com" alt="GitHub Streak" />
 </div>
 
 ---
