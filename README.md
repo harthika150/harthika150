@@ -12,7 +12,7 @@
     <a href="https://github.io">
       <img src="https://shields.io" alt="Portfolio" />
     </a>
-    <a href="https://linkedin.com">
+    <a href="https://www.linkedin.com/">
       <img src="https://shields.io" alt="LinkedIn" />
     </a>
     <a href="https://github.com">
